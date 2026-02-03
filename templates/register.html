@@ -1,0 +1,141 @@
+<!-- templates/register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register | Resume Builder</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0; padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(to right, #4facfe, #38f9d7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 40px;
+      width: 340px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      color: white;
+    }
+
+    .container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-weight: 600;
+    }
+
+    .input-box {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 12px 40px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      background: rgba(255,255,255,0.2);
+      color: white;
+    }
+
+    .input-box input::placeholder {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .input-box i {
+      position: absolute;
+      top: 50%;
+      left: 12px;
+      transform: translateY(-50%);
+      color: white;
+    }
+
+    .container button {
+      width: 100%;
+      padding: 12px;
+      background: white;
+      color: #4facfe;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .container button:hover {
+      background: #f1f1f1;
+    }
+
+    .container .link {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .container .link a {
+      color: #fff;
+      text-decoration: underline;
+      transition: color 0.3s;
+    }
+
+    .container .link a:hover {
+      color: #f1f1f1;
+    }
+
+    ul {
+      list-style: none;
+      font-size: 14px;
+      margin-bottom: 10px;
+      padding: 0;
+      color: #ffdddd;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Register</h2>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <ul>
+          {% for category, message in messages %}
+            <li><strong>{{ category.capitalize() }}:</strong> {{ message }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST">
+      <div class="input-box">
+        <i>👤</i>
+        <input type="text" name="username" placeholder="Username" required>
+      </div>
+
+      <div class="input-box">
+        <i>🔒</i>
+        <input type="password" name="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <div class="link">
+      <p>Already registered? <a href="/login">Login here</a></p>
+    </div>
+  </div>
+
+</body>
+</html>

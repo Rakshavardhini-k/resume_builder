@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ resume.full_name }} - Resume</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f5f5f5;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .resume-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            color: #4e4eb2;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        .skill-badge {
+            background-color: #4e4eb2;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 13px;
+            margin: 2px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+        <div class="resume-card">
+            <h2 class="text-center text-primary mb-2">{{ resume.full_name }}</h2>
+            <p class="text-center text-muted mb-4">{{ resume.job_title }}</p>
+
+            <div class="row mb-4">
+                <div class="col-md-4">
+                    <strong>Email:</strong> {{ resume.email }}<br>
+                    <strong>Phone:</strong> {{ resume.phone }}<br>
+                    <strong>Address:</strong> {{ resume.address }}
+                </div>
+                <div class="col-md-8">
+                    <h5 class="section-title">Professional Summary</h5>
+                    <p>{{ resume.summary }}</p>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h5 class="section-title">Skills</h5>
+                {% for skill in resume.skills.split(',') %}
+                    <span class="skill-badge">{{ skill.strip() }}</span>
+                {% endfor %}
+            </div>
+
+            <div class="mb-4">
+                <h5 class="section-title">Experience</h5>
+                {% set experiences = experience %}
+                {% for exp in experiences %}
+                    <div class="mb-2">
+                        <strong>{{ exp.title }}</strong> @ {{ exp.company }}<br>
+                        <small>{{ exp.startDate }} - {{ exp.endDate }}</small>
+                        <p>{{ exp.description }}</p>
+                    </div>
+                {% endfor %}
+            </div>
+
+            <div>
+                <h5 class="section-title">Education</h5>
+                {% set education_list = education %}
+                {% for edu in education_list %}
+                    <div class="mb-2">
+                        <strong>{{ edu.degree }}</strong> - {{ edu.institution }}<br>
+                        <small>{{ edu.startYear }} - {{ edu.endYear }}</small>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

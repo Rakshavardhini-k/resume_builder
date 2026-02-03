@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Resume Submissions</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container mt-5">
+    <h1 class="mb-4 text-primary">📄 Resume Submissions</h1>
+    
+    {% if resumes %}
+      <table class="table table-bordered table-striped bg-white shadow-sm">
+        <thead class="table-primary">
+          <tr>
+            <th>#</th>
+            <th>Full Name</th>
+            <th>Job Title</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>View</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for resume in resumes %}
+          <tr>
+            <!-- loop.index is 1-based row number -->
+            <td>{{ loop.index }}</td>
+            <td>{{ resume.full_name }}</td>
+            <td>{{ resume.job_title }}</td>
+            <td>{{ resume.email }}</td>
+            <td>{{ resume.phone }}</td>
+            <td>
+              <!-- link to the sequential index -->
+              <a href="{{ url_for('view_resume', index=loop.index) }}"
+                 class="btn btn-sm btn-outline-primary">
+                View
+              </a>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    {% else %}
+      <div class="alert alert-warning">No resumes submitted yet.</div>
+    {% endif %}
+  </div>
+</body>
+</html>

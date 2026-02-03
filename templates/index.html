@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder - Choose Your Template</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .template-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            height: 400px;
+            overflow: hidden;
+        }
+        .template-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .template-preview {
+            background: white;
+            border: 1px solid #e0e0e0;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+        .template-preview::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            background: linear-gradient(transparent, white);
+        }
+        .form-section {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #007bff;
+        }
+        .resume-preview {
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            min-height: 800px;
+        }
+        @media print {
+            .no-print { display: none !important; }
+            .resume-preview { box-shadow: none; }
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #4e4eb2 0%, #764ba2 100%);
+            color: white;
+        }
+        .skill-tag {
+            display: inline-block;
+            background: #5353c1;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            margin: 2px;
+        }
+        body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(to right, #4facfe, #4facfe);
+  padding: 14px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.nav-brand {
+  font-size: 24px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 900;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-links li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #000;
+}
+
+.nav-links li a.active {
+  background-color: #fff;
+  color: #4facfe;
+}
+
+    </style>
+</head>
+<body>
+ <!-- Add this inside your <body> tag -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-brand"></div>
+    <ul class="nav-links">
+      <li><a href="/login">Login</a></li>
+      <li><a href="/register">Register</a></li>
+      <li><a href="/logout">Logout</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- You can add your main content below -->
+
+
+    <!-- Template Selection Page -->
+   <div id="templateSelection" class="container-fluid py-5" style=" background: linear-gradient(135deg, rgba(79, 172, 254, 1), rgba(79, 172, 254, 1)),
+                     url('img_1.jpg') center center / cover no-repeat;;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="display-4 text-white fw-bold mb-3">
+                    <i class="fas fa-file-alt me-3"></i>Resume Builder
+                </h1>
+                <div class="text-end m-3">
+    
+</div>
+
+                <p class="lead text-white">Choose from  professional templates below to create your perfect resume</p>
+            </div>
+            
+            <div class="row g-4">
+                <div id="templateSelection" class="container-fluid py-5" style="
+    background: linear-gradient(135deg, rgba(50, 50, 50, 0.7), );
+">
+    <div class="container">
+        <div class="text-center mb-5">
+          
+        </div>
+
+        <div class="row justify-content-center">
+ 
+        </div>
+    </div>
+</div>
+
+                <!-- Classic Template -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card template-card border-0 shadow" onclick="selectTemplate('classic')">
+                        <div class="template-preview p-3">
+                            <div class="text-center border-bottom pb-2 mb-2">
+                                <h6 class="fw-bold text-primary">JOHN DOE</h6>
+                                <small class="text-muted">Software Developer</small>
+                            </div>
+                            <div class="row">
+                                <div class="col-8">
+                                    <h6 class="text-primary mb-1" style="font-size: 12px;">EXPERIENCE</h6>
+                                    <div class="mb-2">
+                                        <small class="fw-bold">Senior Developer</small><br>
+                                        <small class="text-muted">Tech Corp (2020-2023)</small>
+                                    </div>
+                                    <h6 class="text-primary mb-1" style="font-size: 12px;">EDUCATION</h6>
+                                    <small>BS Computer Science</small>
+                                </div>
+                                <div class="col-4">
+                                    <h6 class="text-primary mb-1" style="font-size: 12px;">SKILLS</h6>
+                                    <small>JavaScript<br>Python<br>React</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-primary">Classic Template</h5>
+                            <p class="card-text">Traditional and professional design using Bootstrap</p>
+                            <span class="badge bg-primary">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modern Template -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card template-card border-0 shadow" onclick="selectTemplate('modern')">
+                        <div class="template-preview p-3 bg-gradient-to-br from-blue-50 to-indigo-100">
+                            <div class="flex items-center mb-3">
+                                <div class="w-12 h-12 bg-blue-500 rounded-full mr-3"></div>
+                                <div>
+                                    <h6 class="font-bold text-gray-800">JANE SMITH</h6>
+                                    <small class="text-gray-600">UX Designer</small>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <div>
+                                    <h6 class="text-blue-600 font-semibold text-xs">EXPERIENCE</h6>
+                                    <small class="block">Lead Designer at StartupCo</small>
+                                </div>
+                                <div>
+                                    <h6 class="text-blue-600 font-semibold text-xs">SKILLS</h6>
+                                    <div class="flex flex-wrap gap-1">
+                                        <span class="bg-blue-500 text-white px-2 py-1 rounded-full text-xs">Figma</span>
+                                        <span class="bg-blue-500 text-white px-2 py-1 rounded-full text-xs">Adobe</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-primary">Modern Template</h5>
+                            <p class="card-text">Clean and contemporary design with Tailwind CSS</p>
+                            <span class="badge bg-info">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional Template -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card template-card border-0 shadow" onclick="selectTemplate('professional')">
+                        <div class="template-preview p-3">
+                            <div class="row">
+                                <div class="col-4 bg-dark text-white p-2">
+                                    <h6 style="font-size: 10px;">CONTACT</h6>
+                                    <small style="font-size: 8px;">john@email.com<br>+1234567890</small>
+                                    <h6 style="font-size: 10px;" class="mt-2">SKILLS</h6>
+                                    <small style="font-size: 8px;">Management<br>Strategy<br>Leadership</small>
+                                </div>
+                                <div class="col-8 p-2">
+                                    <h5 class="fw-bold" style="font-size: 14px;">ALEX JOHNSON</h5>
+                                    <p class="text-muted mb-2" style="font-size: 10px;">PROJECT MANAGER</p>
+                                    <h6 style="font-size: 10px;">EXPERIENCE</h6>
+                                    <small style="font-size: 8px;">
+                                        <strong>Senior PM</strong><br>
+                                        BigCorp Inc. (2019-2023)
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-primary">Professional Template</h5>
+                            <p class="card-text">Corporate and executive style with Bootstrap</p>
+                            <span class="badge bg-dark">Bootstrap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minimalist Template -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card template-card border-0 shadow" onclick="selectTemplate('minimalist')">
+                        <div class="template-preview p-4">
+                            <div class="border-b pb-2 mb-3">
+                                <h5 class="text-2xl font-light text-gray-800">Sarah Wilson</h5>
+                                <p class="text-gray-600 text-sm">Graphic Designer</p>
+                            </div>
+                            <div class="space-y-2">
+                                <div>
+                                    <h6 class="text-gray-800 font-medium text-sm border-b border-gray-300 pb-1">Experience</h6>
+                                    <p class="text-xs text-gray-600">Creative Director</p>
+                                    <p class="text-xs text-gray-500">Design Studio (2021-2023)</p>
+                                </div>
+                                <div>
+                                    <h6 class="text-gray-800 font-medium text-sm border-b border-gray-300 pb-1">Education</h6>
+                                    <p class="text-xs text-gray-600">BFA Graphic Design</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-primary">Minimalist Template</h5>
+                            <p class="card-text">Clean and simple design with Tailwind CSS</p>
+                            <span class="badge bg-secondary">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+<!-- Elegant Template -->
+<div class="col-lg-4 col-md-6">
+  <div class="card template-card border-0 shadow" onclick="selectTemplate('elegant')">
+    <div class="template-preview p-3" style="background: #fff url('https://www.toptal.com/designers/subtlepatterns/patterns/white-paper.png');">
+      <div class="text-center mb-3">
+        <h6 class="fw-bold text-secondary">OLIVIA BROWN</h6>
+        <small class="text-muted">Marketing Manager</small>
+      </div>
+      <div class="row">
+        <div class="col-8">
+          <h6 class="text-secondary mb-1" style="font-size: 12px;">SUMMARY</h6>
+          <small class="d-block" style="font-size: 10px;">
+            Results-oriented marketer with a flair for brand storytelling.
+          </small>
+        </div>
+        <div class="col-4">
+          <h6 class="text-secondary mb-1" style="font-size: 12px;">SKILLS</h6>
+          <small style="font-size: 10px;">SEO<br>Content<br>Strategy</small>
+        </div>
+      </div>
+    </div>
+    <div class="card-body text-center">
+      <h5 class="card-title text-secondary">Elegant Template</h5>
+      <p class="card-text">Clean whitespace and refined typography.</p>
+      <span class="badge bg-secondary">Subtle Patterns</span>
+    </div>
+  </div>
+</div>
+
+<!-- Corporate Blue Template -->
+<div class="col-lg-4 col-md-6">
+  <div class="card template-card border-0 shadow" onclick="selectTemplate('corporate-blue')">
+    <div class="template-preview p-3" style="background: linear-gradient(135deg, #0d6efd 0%, #3c8dbc 100%); color: white;">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <h6 class="fw-bold mb-0">ANDREW LEE</h6>
+          <small>Financial Analyst</small>
+        </div>
+        <i class="fas fa-chart-line fa-2x"></i>
+      </div>
+      <div>
+        <h6 style="font-size: 12px;">EXPERIENCE</h6>
+        <small style="font-size: 10px;">Senior Analyst<br>BlueChip Inc.</small>
+      </div>
+      <div class="mt-2">
+        <h6 style="font-size: 12px;">EDUCATION</h6>
+        <small style="font-size: 10px;">MBA Finance</small>
+      </div>
+    </div>
+    <div class="card-body text-center">
+      <h5 class="card-title text-primary">Corporate Blue</h5>
+      <p class="card-text">Professional look with a trust‑inspiring blue palette.</p>
+      <span class="badge bg-primary">Bootstrap</span>
+    </div>
+  </div>
+</div>
+
+<!-- Modern Dark Template -->
+<div class="col-lg-4 col-md-6">
+  <div class="card template-card border-0 shadow" onclick="selectTemplate('modern-dark')">
+    <div class="template-preview p-3 bg-dark text-light">
+      <div class="text-center mb-3">
+        <h6 class="fw-bold mb-0" style="letter-spacing: 1px;">SOPHIA NGUYEN</h6>
+        <small>UI/UX Designer</small>
+      </div>
+      <div class="row">
+        <div class="col-6">
+          <h6 style="font-size: 10px;">PROJECTS</h6>
+          <small style="font-size: 8px;">E‑Commerce App<br>Portfolio Site</small>
+        </div>
+        <div class="col-6">
+          <h6 style="font-size: 10px;">TOOLS</h6>
+          <small style="font-size: 8px;">Figma<br>Sketch<br>Adobe XD</small>
+        </div>
+      </div>
+    </div>
+    <div class="card-body text-center">
+      <h5 class="card-title text-dark">Modern Dark</h5>
+      <p class="card-text">Sleek dark mode with bold accents.</p>
+      <span class="badge bg-dark text-light">Custom CSS</span>
+    </div>
+  </div>
+</div>
+
+                <!-- Creative Template -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card template-card border-0 shadow" onclick="selectTemplate('creative')">
+                        <div class="template-preview p-3" style="background: linear-gradient(45deg, #ff6b6b, #4ecdc4);">
+                            <div class="text-white text-center mb-2">
+                                <div class="rounded-circle bg-white d-inline-block p-2 mb-1" style="width: 40px; height: 40px;">
+                                    <i class="fas fa-user text-primary"></i>
+                                </div>
+                                <h6 class="fw-bold mb-0">MIKE CHEN</h6>
+                                <small>Creative Director</small>
+                            </div>
+                            <div class="row text-white">
+                                <div class="col-6">
+                                    <h6 style="font-size: 10px;">EXPERIENCE</h6>
+                                    <small style="font-size: 8px;">Art Director<br>Creative Agency</small>
+                                </div>
+                                <div class="col-6">
+                                    <h6 style="font-size: 10px;">SKILLS</h6>
+                                    <small style="font-size: 8px;">Photoshop<br>Illustrator<br>Branding</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-primary">Creative Template</h5>
+                            <p class="card-text">Bold and artistic design with custom CSS</p>
+                            <span class="badge bg-warning text-dark">Custom CSS</span>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <div class="text-center my-4">
+  <a href="/builder" class="btn btn-outline-primary">
+  <i class="fas fa-plus"></i> Build Your Own Template
+</a>
+</div>
+
+
+
+<!-- Resume Builder Form
+    <div id="resumeBuilder" style="display: none;">
+        <div class="container-fluid">
+            <div class="row">
+                
+                <div class="col-lg-4 p-4 no-print" style="background: #7157cd; min-height: 100vh;">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="text-primary">
+                            <i class="fas fa-edit me-2"></i>Edit Resume
+                        </h4>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="backToTemplates()">
+                            <i class="fas fa-arrow-left me-1"></i>Back
+                        </button>
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <h5 class="text-primary mb-3">
+                            <i class="fas fa-user me-2"></i>Personal Information
+                        </h5>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName" placeholder="John Doe" onchange="updateResume()">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Job Title</label>
+                            <input type="text" class="form-control" id="jobTitle" placeholder="Software Developer" onchange="updateResume()">
+                        </div>
+                        <div class="row">
+                            <div class="col-6 mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="john@email.com" onchange="updateResume()">
+                            </div>
+                            <div class="col-6 mb-3">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+1234567890" onchange="updateResume()">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Address</label>
+                            <input type="text" class="form-control" id="address" placeholder="City, Country" onchange="updateResume()">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Professional Summary</label>
+                            <textarea class="form-control" id="summary" rows="3" placeholder="Brief professional summary..." onchange="updateResume()"></textarea>
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="text-primary mb-0">
+                                <i class="fas fa-briefcase me-2"></i>Experience
+                            </h5>
+                            <button class="btn btn-outline-primary btn-sm" onclick="addExperience()">
+                                <i class="fas fa-plus me-1"></i>Add
+                            </button>
+                        </div>
+                        <div id="experienceContainer">
+                            
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="text-primary mb-0">
+                                <i class="fas fa-graduation-cap me-2"></i>Education
+                            </h5>
+                            <button class="btn btn-outline-primary btn-sm" onclick="addEducation()">
+                                <i class="fas fa-plus me-1"></i>Add
+                            </button>
+                        </div>
+                        <div id="educationContainer">
+                           
+                        </div>
+                    </div>
+
+                   
+                    <div class="form-section">
+                        <h5 class="text-primary mb-3">
+                            <i class="fas fa-cogs me-2"></i>Skills
+                        </h5>
+                        <div class="mb-3">
+                            <label class="form-label">Add Skill</label>
+                            <div class="input-group">
+                                <input type="text" class="form-control" id="skillInput" placeholder="Enter skill">
+                                <button class="btn btn-outline-primary" onclick="addSkill()">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="skillsList" class="mb-3">
+                           
+                        </div>
+                    </div>
+
+                    <div class="form-section text-center">
+                        <button class="btn btn-primary me-2" onclick="downloadPDF()">
+                            <i class="fas fa-download me-1"></i>Download PDF
+                        </button>
+                        <button class="btn btn-outline-primary" onclick="printResume()">
+                            <i class="fas fa-print me-1"></i>Print
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-8 p-0">
+                    <div id="resumePreview" class="resume-preview p-4">
+                         Resume content will be generated here 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+--> 
+<!-- Resume Builder Form -->
+<div id="resumeBuilder" style="display: none;">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-lg-4 p-4 no-print" style="background: #7157cd; min-height: 100vh;">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="text-primary">
+                            <i class="fas fa-edit me-2"></i>Edit Resume
+                        </h4>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="backToTemplates()">
+                            <i class="fas fa-arrow-left me-1"></i>Back
+                        </button>
+                    </div>
+        <form method="POST" action="/submit" onsubmit="beforeSubmit()">
+          <div class="form-section">
+            <h5 class="text-primary mb-3"><i class="fas fa-user me-2"></i>Personal Information</h5>
+            <input type="text" class="form-control mb-2" id="fullName" name="full_name" placeholder="Full Name" onchange="updateResume()">
+            <input type="text" class="form-control mb-2" id="jobTitle" name="job_title" placeholder="Job Title" onchange="updateResume()">
+            <input type="email" class="form-control mb-2" id="email" name="email" placeholder="Email" onchange="updateResume()">
+            <input type="tel" class="form-control mb-2" id="phone" name="phone" placeholder="Phone" onchange="updateResume()">
+            <input type="text" class="form-control mb-2" id="address" name="address" placeholder="Address" onchange="updateResume()">
+            <textarea class="form-control mb-2" id="summary" name="summary" placeholder="Professional Summary" rows="3" onchange="updateResume()"></textarea>
+          </div>
+          <div class="form-section">
+            <h5 class="text-primary mb-3"><i class="fas fa-briefcase me-2"></i>Experience</h5>
+            <button class="btn btn-outline-primary btn-sm mb-3" type="button" onclick="addExperience()">+ Add Experience</button>
+            <div id="experienceContainer"></div>
+          </div>
+          <div class="form-section">
+            <h5 class="text-primary mb-3"><i class="fas fa-graduation-cap me-2"></i>Education</h5>
+            <button class="btn btn-outline-primary btn-sm mb-3" type="button" onclick="addEducation()">+ Add Education</button>
+            <div id="educationContainer"></div>
+          </div>
+          <div class="form-section">
+            <h5 class="text-primary mb-3"><i class="fas fa-cogs me-2"></i>Skills</h5>
+            <div class="input-group mb-3">
+              <input type="text" class="form-control" id="skillInput" placeholder="Enter skill">
+              <button class="btn btn-outline-primary" type="button" onclick="addSkill()">
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+            <div id="skillsList"></div>
+          </div>
+          <div class="form-section text-center">
+                        <button class="btn btn-primary me-2" onclick="downloadPDF()">
+                            <i class="fas fa-download me-1"></i>Download PDF
+                        </button>
+                        <button class="btn btn-outline-primary" onclick="printResume()">
+                            <i class="fas fa-print me-1"></i>Print
+                        </button>
+                    </div>
+          <input type="hidden" name="skills" id="skillsInput">
+          <input type="hidden" name="experience" id="expInput">
+          <input type="hidden" name="education" id="eduInput">
+          <div class="form-section text-center">
+            <button type="submit" class="btn btn-success w-100">
+              <i class="fas fa-save me-1"></i>Save Resume
+            </button>
+          </div>
+         
+
+        </form>
+      </div>
+      <div class="col-lg-8 p-4">
+        <div id="resumePreview" class="resume-preview p-4 bg-white shadow rounded">
+        
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+        let currentTemplate = '';
+        let experienceCount = 0;
+        let educationCount = 0;
+        let skills = [];
+
+        function selectTemplate(template) {
+            currentTemplate = template;
+            document.getElementById('templateSelection').style.display = 'none';
+            document.getElementById('resumeBuilder').style.display = 'block';
+            
+            // Initialize with default experience and education
+            addExperience();
+            addEducation();
+            
+            updateResume();
+        }
+
+        function backToTemplates() {
+            document.getElementById('templateSelection').style.display = 'block';
+            document.getElementById('resumeBuilder').style.display = 'none';
+            
+            // Reset form
+            document.querySelectorAll('input, textarea').forEach(input => input.value = '');
+            document.getElementById('experienceContainer').innerHTML = '';
+            document.getElementById('educationContainer').innerHTML = '';
+            document.getElementById('skillsList').innerHTML = '';
+            skills = [];
+            experienceCount = 0;
+            educationCount = 0;
+        }
+
+        function addExperience() {
+            const container = document.getElementById('experienceContainer');
+            const id = `exp_${experienceCount++}`;
+            
+            const expDiv = document.createElement('div');
+            expDiv.className = 'border rounded p-3 mb-3';
+            expDiv.innerHTML = `
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h6 class="mb-0">Experience ${experienceCount}</h6>
+                    <button class="btn btn-outline-danger btn-sm" onclick="removeElement(this.parentElement.parentElement)">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+                <div class="mb-2">
+                    <input type="text" class="form-control form-control-sm mb-2" placeholder="Job Title" onchange="updateResume()">
+                </div>
+                <div class="mb-2">
+                    <input type="text" class="form-control form-control-sm mb-2" placeholder="Company Name" onchange="updateResume()">
+                </div>
+                <div class="row">
+                    <div class="col-6">
+                        <input type="text" class="form-control form-control-sm mb-2" placeholder="Start Date" onchange="updateResume()">
+                    </div>
+                    <div class="col-6">
+                        <input type="text" class="form-control form-control-sm mb-2" placeholder="End Date" onchange="updateResume()">
+                    </div>
+                </div>
+                <textarea class="form-control form-control-sm" rows="2" placeholder="Job description..." onchange="updateResume()"></textarea>
+            `;
+            container.appendChild(expDiv);
+            updateResume();
+        }
+
+        function addEducation() {
+            const container = document.getElementById('educationContainer');
+            const id = `edu_${educationCount++}`;
+            
+            const eduDiv = document.createElement('div');
+            eduDiv.className = 'border rounded p-3 mb-3';
+            eduDiv.innerHTML = `
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <h6 class="mb-0">Education ${educationCount}</h6>
+                    <button class="btn btn-outline-danger btn-sm" onclick="removeElement(this.parentElement.parentElement)">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+                <div class="mb-2">
+                    <input type="text" class="form-control form-control-sm mb-2" placeholder="Degree" onchange="updateResume()">
+                </div>
+                <div class="mb-2">
+                    <input type="text" class="form-control form-control-sm mb-2" placeholder="Institution" onchange="updateResume()">
+                </div>
+                <div class="row">
+                    <div class="col-6">
+                        <input type="text" class="form-control form-control-sm mb-2" placeholder="Start Year" onchange="updateResume()">
+                    </div>
+                    <div class="col-6">
+                        <input type="text" class="form-control form-control-sm mb-2" placeholder="End Year" onchange="updateResume()">
+                    </div>
+                </div>
+            `;
+            container.appendChild(eduDiv);
+            updateResume();
+        }
+
+        function addSkill() {
+            const skillInput = document.getElementById('skillInput');
+            const skill = skillInput.value.trim();
+            
+            if (skill && !skills.includes(skill)) {
+                skills.push(skill);
+                skillInput.value = '';
+                updateSkillsList();
+                updateResume();
+            }
+        }
+
+        function updateSkillsList() {
+            const container = document.getElementById('skillsList');
+            container.innerHTML = skills.map(skill => `
+                <span class="skill-tag me-1 mb-1">
+                    ${skill}
+                    <i class="fas fa-times ms-1" onclick="removeSkill('${skill}')" style="cursor: pointer;"></i>
+                </span>
+            `).join('');
+        }
+
+        function removeSkill(skill) {
+            skills = skills.filter(s => s !== skill);
+            updateSkillsList();
+            updateResume();
+        }
+
+        function removeElement(element) {
+            element.remove();
+            updateResume();
+        }
+
+        function getFormData() {
+            const data = {
+                fullName: document.getElementById('fullName').value || 'Your Name',
+                jobTitle: document.getElementById('jobTitle').value || 'Your Job Title',
+                email: document.getElementById('email').value || 'your.email@example.com',
+                phone: document.getElementById('phone').value || '+1234567890',
+                address: document.getElementById('address').value || 'Your City, Country',
+                summary: document.getElementById('summary').value || 'Professional summary goes here...',
+                experiences: [],
+                education: [],
+                skills: skills
+            };
+
+            // Get experiences
+            const expContainers = document.querySelectorAll('#experienceContainer > div');
+            expContainers.forEach(container => {
+                const inputs = container.querySelectorAll('input, textarea');
+                if (inputs.length >= 5) {
+                    data.experiences.push({
+                        title: inputs[0].value || 'Job Title',
+                        company: inputs[1].value || 'Company Name',
+                        startDate: inputs[2].value || 'Start Date',
+                        endDate: inputs[3].value || 'End Date',
+                        description: inputs[4].value || 'Job description...'
+                    });
+                }
+            });
+
+            // Get education
+            const eduContainers = document.querySelectorAll('#educationContainer > div');
+            eduContainers.forEach(container => {
+                const inputs = container.querySelectorAll('input');
+                if (inputs.length >= 4) {
+                    data.education.push({
+                        degree: inputs[0].value || 'Degree',
+                        institution: inputs[1].value || 'Institution',
+                        startYear: inputs[2].value || 'Start Year',
+                        endYear: inputs[3].value || 'End Year'
+                    });
+                }
+            });
+
+            return data;
+        }
+
+        function updateResume() {
+            const data = getFormData();
+            const preview = document.getElementById('resumePreview');
+            
+            switch(currentTemplate) {
+                case 'classic':
+                    preview.innerHTML = generateClassicTemplate(data);
+                    break;
+                case 'modern':
+                    preview.innerHTML = generateModernTemplate(data);
+                    break;
+                case 'professional':
+                    preview.innerHTML = generateProfessionalTemplate(data);
+                    break;
+                case 'minimalist':
+                    preview.innerHTML = generateMinimalistTemplate(data);
+                    break;
+                case 'creative':
+                    preview.innerHTML = generateCreativeTemplate(data);
+                    break;
+            }
+        }
+
+        function generateClassicTemplate(data) {
+            return `
+                <div class="container-fluid">
+                    <div class="text-center border-bottom pb-4 mb-4">
+                        <h1 class="display-4 fw-bold text-primary">${data.fullName}</h1>
+                        <h4 class="text-muted">${data.jobTitle}</h4>
+                        <div class="row justify-content-center mt-3">
+                            <div class="col-auto">
+                                <i class="fas fa-envelope text-primary me-2"></i>${data.email}
+                            </div>
+                            <div class="col-auto">
+                                <i class="fas fa-phone text-primary me-2"></i>${data.phone}
+                            </div>
+                            <div class="col-auto">
+                                <i class="fas fa-map-marker-alt text-primary me-2"></i>${data.address}
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-8">
+                            <div class="mb-4">
+                                <h4 class="text-primary border-bottom pb-2">PROFESSIONAL SUMMARY</h4>
+                                <p>${data.summary}</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="text-primary border-bottom pb-2">EXPERIENCE</h4>
+                                ${data.experiences.map(exp => `
+                                    <div class="mb-3">
+                                        <div class="d-flex justify-content-between">
+                                            <h5 class="fw-bold">${exp.title}</h5>
+                                            <span class="text-muted">${exp.startDate} - ${exp.endDate}</span>
+                                        </div>
+                                        <h6 class="text-primary">${exp.company}</h6>
+                                        <p>${exp.description}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="text-primary border-bottom pb-2">EDUCATION</h4>
+                                ${data.education.map(edu => `
+                                    <div class="mb-3">
+                                        <div class="d-flex justify-content-between">
+                                            <h5 class="fw-bold">${edu.degree}</h5>
+                                            <span class="text-muted">${edu.startYear} - ${edu.endYear}</span>
+                                        </div>
+                                        <h6 class="text-primary">${edu.institution}</h6>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="bg-light p-3 rounded">
+                                <h4 class="text-primary border-bottom pb-2">SKILLS</h4>
+                                <div class="d-flex flex-wrap">
+                                    ${data.skills.map(skill => `
+                                        <span class="badge bg-primary me-1 mb-1">${skill}</span>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function generateModernTemplate(data) {
+            return `
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-100 p-6 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mr-6">
+                            <span class="text-white text-2xl font-bold">${data.fullName.charAt(0)}</span>
+                        </div>
+                        <div>
+                            <h1 class="text-4xl font-bold text-gray-800">${data.fullName}</h1>
+                            <h2 class="text-xl text-blue-600">${data.jobTitle}</h2>
+                            <div class="flex space-x-4 mt-2 text-gray-600">
+                                <span>${data.email}</span>
+                                <span>${data.phone}</span>
+                                <span>${data.address}</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg p-6 mb-6 shadow-sm">
+                        <h3 class="text-2xl font-semibold text-blue-600 mb-3">About Me</h3>
+                        <p class="text-gray-700 leading-relaxed">${data.summary}</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="md:col-span-2">
+                            <div class="bg-white rounded-lg p-6 mb-6 shadow-sm">
+                                <h3 class="text-2xl font-semibold text-blue-600 mb-4">Experience</h3>
+                                ${data.experiences.map(exp => `
+                                    <div class="mb-4 pb-4 border-b border-gray-200 last:border-b-0">
+                                        <div class="flex justify-between items-start mb-2">
+                                            <h4 class="text-lg font-semibold text-gray-800">${exp.title}</h4>
+                                            <span class="text-sm text-gray-500 bg-gray-100 px-2 py-1 rounded">${exp.startDate} - ${exp.endDate}</span>
+                                        </div>
+                                        <p class="text-blue-600 font-medium mb-2">${exp.company}</p>
+                                        <p class="text-gray-700">${exp.description}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                            
+                            <div class="bg-white rounded-lg p-6 shadow-sm">
+                                <h3 class="text-2xl font-semibold text-blue-600 mb-4">Education</h3>
+                                ${data.education.map(edu => `
+                                    <div class="mb-4">
+                                        <div class="flex justify-between items-start mb-1">
+                                            <h4 class="text-lg font-semibold text-gray-800">${edu.degree}</h4>
+                                            <span class="text-sm text-gray-500">${edu.startYear} - ${edu.endYear}</span>
+                                        </div>
+                                        <p class="text-blue-600">${edu.institution}</p>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="bg-white rounded-lg p-6 shadow-sm">
+                                <h3 class="text-2xl font-semibold text-blue-600 mb-4">Skills</h3>
+                                <div class="flex flex-wrap gap-2">
+                                    ${data.skills.map(skill => `
+                                        <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">${skill}</span>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function generateProfessionalTemplate(data) {
+            return `
+                <div class="row g-0">
+                    <div class="col-md-4 bg-dark text-white p-4">
+                        <div class="text-center mb-4">
+                            <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="fas fa-user fa-2x text-dark"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="text-uppercase mb-3">Contact</h5>
+                            <div class="mb-2">
+                                <i class="fas fa-envelope me-2"></i>
+                                <small>${data.email}</small>
+                            </div>
+                            <div class="mb-2">
+                                <i class="fas fa-phone me-2"></i>
+                                <small>${data.phone}</small>
+                            </div>
+                            <div class="mb-2">
+                                <i class="fas fa-map-marker-alt me-2"></i>
+                                <small>${data.address}</small>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="text-uppercase mb-3">Skills</h5>
+                            ${data.skills.map(skill => `
+                                <div class="mb-2">
+                                    <span class="badge bg-light text-dark">${skill}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-8 p-4">
+                        <div class="mb-4">
+                            <h1 class="display-5 fw-bold text-uppercase">${data.fullName}</h1>
+                            <h4 class="text-muted text-uppercase">${data.jobTitle}</h4>
+                            <hr class="border-3 border-dark w-25">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="text-uppercase fw-bold">Professional Summary</h4>
+                            <p>${data.summary}</p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="text-uppercase fw-bold">Experience</h4>
+                            ${data.experiences.map(exp => `
+                                <div class="mb-3">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div>
+                                            <h5 class="fw-bold mb-1">${exp.title}</h5>
+                                            <h6 class="text-primary">${exp.company}</h6>
+                                        </div>
+                                        <span class="badge bg-secondary">${exp.startDate} - ${exp.endDate}</span>
+                                    </div>
+                                    <p class="mb-0">${exp.description}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 class="text-uppercase fw-bold">Education</h4>
+                            ${data.education.map(edu => `
+                                <div class="mb-3">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div>
+                                            <h5 class="fw-bold mb-1">${edu.degree}</h5>
+                                            <h6 class="text-primary">${edu.institution}</h6>
+                                        </div>
+                                        <span class="badge bg-secondary">${edu.startYear} - ${edu.endYear}</span>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function generateMinimalistTemplate(data) {
+            return `
+                <div class="max-w-4xl mx-auto p-8 font-light">
+                    <div class="border-b border-gray-300 pb-6 mb-8">
+                        <h1 class="text-5xl font-light text-gray-800 mb-2">${data.fullName}</h1>
+                        <p class="text-xl text-gray-600 mb-4">${data.jobTitle}</p>
+                        <div class="flex space-x-6 text-gray-500">
+                            <span>${data.email}</span>
+                            <span>${data.phone}</span>
+                            <span>${data.address}</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <p class="text-gray-700 leading-relaxed">${data.summary}</p>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h2 class="text-2xl font-medium text-gray-800 border-b border-gray-300 pb-2 mb-6">Experience</h2>
+                        ${data.experiences.map(exp => `
+                            <div class="mb-6">
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <h3 class="text-lg font-medium text-gray-800">${exp.title}</h3>
+                                    <span class="text-sm text-gray-500">${exp.startDate} - ${exp.endDate}</span>
+                                </div>
+                                <p class="text-gray-600 font-medium mb-2">${exp.company}</p>
+                                <p class="text-gray-700">${exp.description}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h2 class="text-2xl font-medium text-gray-800 border-b border-gray-300 pb-2 mb-6">Education</h2>
+                        ${data.education.map(edu => `
+                            <div class="mb-4">
+                                <div class="flex justify-between items-baseline mb-1">
+                                    <h3 class="text-lg font-medium text-gray-800">${edu.degree}</h3>
+                                    <span class="text-sm text-gray-500">${edu.startYear} - ${edu.endYear}</span>
+                                </div>
+                                <p class="text-gray-600">${edu.institution}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                    
+                    <div>
+                        <h2 class="text-2xl font-medium text-gray-800 border-b border-gray-300 pb-2 mb-6">Skills</h2>
+                        <div class="flex flex-wrap gap-3">
+                            ${data.skills.map(skill => `
+                                <span class="text-gray-700 border border-gray-300 px-3 py-1 rounded">${skill}</span>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function generateCreativeTemplate(data) {
+            return `
+                <div class="position-relative" style="background: linear-gradient(135deg, #ff6b6b, #4ecdc4); min-height: 100vh;">
+                    <div class="container py-5">
+                        <div class="text-center text-white mb-5">
+                            <div class="rounded-circle bg-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 120px; height: 120px;">
+                                <i class="fas fa-user fa-3x text-primary"></i>
+                            </div>
+                            <h1 class="display-3 fw-bold mb-2">${data.fullName}</h1>
+                            <h3 class="mb-4">${data.jobTitle}</h3>
+                            <div class="d-flex justify-content-center flex-wrap gap-3">
+                                <span class="badge bg-white text-dark px-3 py-2">${data.email}</span>
+                                <span class="badge bg-white text-dark px-3 py-2">${data.phone}</span>
+                                <span class="badge bg-white text-dark px-3 py-2">${data.address}</span>
+                            </div>
+                        </div>
+                        
+                        <div class="row g-4">
+                            <div class="col-md-8">
+                                <div class="card border-0 shadow-lg mb-4" style="backdrop-filter: blur(10px); background: rgba(255,255,255,0.9);">
+                                    <div class="card-body p-4">
+                                        <h4 class="card-title text-primary fw-bold mb-3">
+                                            <i class="fas fa-quote-left me-2"></i>About Me
+                                        </h4>
+                                        <p class="card-text">${data.summary}</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="card border-0 shadow-lg mb-4" style="backdrop-filter: blur(10px); background: rgba(255,255,255,0.9);">
+                                    <div class="card-body p-4">
+                                        <h4 class="card-title text-primary fw-bold mb-3">
+                                            <i class="fas fa-briefcase me-2"></i>Experience
+                                        </h4>
+                                        ${data.experiences.map(exp => `
+                                            <div class="mb-4 pb-3 border-bottom">
+                                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                                    <h5 class="fw-bold text-dark">${exp.title}</h5>
+                                                    <span class="badge bg-primary">${exp.startDate} - ${exp.endDate}</span>
+                                                </div>
+                                                <h6 class="text-secondary mb-2">${exp.company}</h6>
+                                                <p class="mb-0">${exp.description}</p>
+                                            </div>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                                
+                                <div class="card border-0 shadow-lg" style="backdrop-filter: blur(10px); background: rgba(255,255,255,0.9);">
+                                    <div class="card-body p-4">
+                                        <h4 class="card-title text-primary fw-bold mb-3">
+                                            <i class="fas fa-graduation-cap me-2"></i>Education
+                                        </h4>
+                                        ${data.education.map(edu => `
+                                            <div class="mb-3">
+                                                <div class="d-flex justify-content-between align-items-start mb-1">
+                                                    <h5 class="fw-bold text-dark">${edu.degree}</h5>
+                                                    <span class="badge bg-primary">${edu.startYear} - ${edu.endYear}</span>
+                                                </div>
+                                                <h6 class="text-secondary">${edu.institution}</h6>
+                                            </div>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-4">
+                                <div class="card border-0 shadow-lg" style="backdrop-filter: blur(10px); background: rgba(255,255,255,0.9);">
+                                    <div class="card-body p-4">
+                                        <h4 class="card-title text-primary fw-bold mb-3">
+                                            <i class="fas fa-cogs me-2"></i>Skills
+                                        </h4>
+                                        <div class="d-flex flex-wrap gap-2">
+                                            ${data.skills.map(skill => `
+                                                <span class="badge bg-primary px-3 py-2">${skill}</span>
+                                            `).join('')}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function downloadPDF() {
+            window.print();
+        }
+
+        function printResume() {
+            window.print();
+        }
+
+        // Handle Enter key for skill input
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('skillInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    addSkill();
+                }
+            });
+        });
+        function beforeSubmit() {
+            const data = getFormData();
+            document.getElementById('skillsInput').value = data.skills.join(",");
+            document.getElementById('expInput').value = JSON.stringify(data.experiences);
+            document.getElementById('eduInput').value = JSON.stringify(data.education);
+  }
+    </script>
+</body>
+</html>
+

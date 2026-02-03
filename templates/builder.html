@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Resume Builder</title>
+  <link href="https://unpkg.com/grapesjs/dist/css/grapes.min.css" rel="stylesheet"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+  <style>
+    body, html {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    #topbar {
+      background: #4B4CD9;
+      color: white;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #topbar h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+    #topbar button {
+      margin-left: 10px;
+    }
+    #gjs {
+      height: calc(100vh - 50px);
+    }
+  </style>
+</head>
+<body>
+
+<div id="topbar">
+  <h2>🎨 Create Your Resume</h2>
+  <div>
+    <button onclick="editor.runCommand('core:undo')">Undo</button>
+    <button onclick="editor.runCommand('core:redo')">Redo</button>
+    <button onclick="editor.DomComponents.clear()">Clear</button>
+    <button onclick="saveAndDownload()" class="btn btn-success mt-2">💾 Save & Download PDF</button>
+  </div>
+</div>
+
+<!-- Hidden form to send data to backend -->
+<form id="resumeForm" method="POST" action="/save-custom-resume">
+  <input type="hidden" name="html" id="hiddenHTML">
+  <input type="hidden" name="full_name" id="full_name">
+  <input type="hidden" name="email" id="email">
+  <input type="hidden" name="phone" id="phone">
+</form>
+
+<div id="gjs"></div>
+
+<script src="https://unpkg.com/grapesjs"></script>
+<script>
+  const editor = grapesjs.init({
+    container: '#gjs',
+    height: '100%',
+    fromElement: false,
+    storageManager: false,
+    plugins: ['gjs-blocks-basic'],
+    pluginsOpts: {
+      'gjs-blocks-basic': {
+        flexGrid: true,
+        blocks: ['column1', 'column2', 'text', 'link', 'image', 'video'],
+      }
+    },
+    components: `
+      <section style="padding: 20px; font-family: Arial;">
+        <h1 style="color: #333;">Your Name</h1>
+        <h4>Job Title</h4>
+        <p><strong>Email:</strong> your@email.com | <strong>Phone:</strong> 1234567890</p>
+        <hr>
+        <h3>Experience</h3>
+        <p>Describe your work experience here...</p>
+        <h3>Education</h3>
+        <p>List your education here...</p>
+        <h3>Skills</h3>
+        <ul><li>Python</li><li>HTML</li><li>CSS</li></ul>
+      </section>
+    `
+  });
+
+  async function saveAndDownload() {
+    const full_name = prompt("Enter your full name:");
+    const email = prompt("Enter your email:");
+    const phone = prompt("Enter your phone number:");
+
+    if (!full_name || !email || !phone) {
+      alert("All fields are required to generate the resume.");
+      return;
+    }
+
+    // Wait for the DOM to be stable before capturing content
+    const resumeHtml = editor.getHtml();
+    const resumeCss = editor.getCss();
+
+    // Full HTML for backend storage and PDF
+    const fullHtml = `
+      <html>
+        <head>
+          <meta charset="utf-8">
+          <style>${resumeCss}</style>
+        </head>
+        <body>${resumeHtml}</body>
+      </html>
+    `;
+
+    // Send to backend
+    document.getElementById("hiddenHTML").value = fullHtml;
+    document.getElementById("full_name").value = full_name;
+    document.getElementById("email").value = email;
+    document.getElementById("phone").value = phone;
+    document.getElementById("resumeForm").submit();
+
+    // Render for html2pdf
+    const pdfContainer = document.createElement("div");
+    pdfContainer.innerHTML = fullHtml;
+    pdfContainer.style.display = 'none';  // Keep it hidden
+    document.body.appendChild(pdfContainer);
+
+    setTimeout(() => {
+      html2pdf().from(pdfContainer).set({
+        margin: 0.5,
+        filename: `${full_name}_resume.pdf`,
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+      }).save().then(() => {
+        document.body.removeChild(pdfContainer);  // Clean up
+      });
+    }, 200); // Delay to ensure DOM updates
+  }
+</script>
+
+</body>
+</html>
